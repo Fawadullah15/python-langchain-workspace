@@ -1,0 +1,8 @@
+print("enter your matric marks")
+marks = int(input())
+print("enter your FSC marks")
+fsc = int(input())
+print("enter your MDCAT test marks")
+mdcat = int(input())
+aggregate = (marks * 0.10) + (fsc * 0.40) + (mdcat * 0.50)
+print("your aggregate is", aggregate)
